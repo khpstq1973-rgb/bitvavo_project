@@ -1,0 +1,374 @@
+2025-08-04 11:44:29.964925 - Buy Order: {'orderId': 'TEST-5275', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29445.12}
+2025-08-04 11:44:29.967001 - Sell Order: {'orderId': 'TEST-3543', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30894.57} | Profit: 4.24%
+2025-08-04 11:44:32.970671 - Buy Order: {'orderId': 'TEST-8967', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30514.22}
+2025-08-04 11:44:35.977611 - Buy Order: {'orderId': 'TEST-5623', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29399.24}
+2025-08-04 11:44:38.984213 - Buy Order: {'orderId': 'TEST-9586', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30100.62}
+2025-08-04 11:44:41.989968 - Buy Order: {'orderId': 'TEST-4436', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29414.34}
+2025-08-04 11:44:44.997677 - Buy Order: {'orderId': 'TEST-2697', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30518.48}
+2025-08-04 11:44:45.004994 - Sell Order: {'orderId': 'TEST-4660', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29857.13} | Profit: 3.48%
+2025-08-04 11:44:48.013293 - Buy Order: {'orderId': 'TEST-8392', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30991.53}
+2025-08-04 11:44:51.020906 - Buy Order: {'orderId': 'TEST-8621', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30153.05}
+2025-08-04 11:44:51.029094 - Sell Order: {'orderId': 'TEST-7397', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29031.5} | Profit: 5.60%
+2025-08-04 11:44:54.036060 - Buy Order: {'orderId': 'TEST-3980', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30778.29}
+2025-08-04 11:44:57.044015 - Buy Order: {'orderId': 'TEST-4375', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30155.02}
+2025-08-04 11:45:00.051989 - Buy Order: {'orderId': 'TEST-5901', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30207.51}
+2025-08-04 11:45:03.056758 - Buy Order: {'orderId': 'TEST-1922', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30141.91}
+2025-08-04 11:45:06.063997 - Buy Order: {'orderId': 'TEST-3033', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29844.02}
+2025-08-04 11:45:09.074178 - Buy Order: {'orderId': 'TEST-8307', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30332.55}
+2025-08-04 11:45:12.080091 - Buy Order: {'orderId': 'TEST-3696', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30350.03}
+2025-08-04 11:45:15.087818 - Buy Order: {'orderId': 'TEST-3774', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30629.89}
+2025-08-04 11:45:18.097891 - Buy Order: {'orderId': 'TEST-3606', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30941.84}
+2025-08-04 11:45:18.105688 - Sell Order: {'orderId': 'TEST-5654', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29471.7} | Profit: 2.99%
+2025-08-04 11:45:21.109783 - Buy Order: {'orderId': 'TEST-2866', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30551.01}
+2025-08-04 11:45:24.116676 - Buy Order: {'orderId': 'TEST-5168', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30262.5}
+2025-08-04 11:45:27.123014 - Buy Order: {'orderId': 'TEST-7962', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30610.89}
+2025-08-04 11:45:27.131058 - Sell Order: {'orderId': 'TEST-6355', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29732.24} | Profit: 5.63%
+2025-08-04 11:45:30.139550 - Buy Order: {'orderId': 'TEST-6388', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29708.96}
+2025-08-04 11:45:33.144733 - Buy Order: {'orderId': 'TEST-9258', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29115.73}
+2025-08-04 11:45:36.150202 - Buy Order: {'orderId': 'TEST-3550', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30637.83}
+2025-08-04 11:45:39.157779 - Buy Order: {'orderId': 'TEST-5269', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30034.07}
+2025-08-04 11:45:39.164753 - Sell Order: {'orderId': 'TEST-8528', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29268.54} | Profit: 5.92%
+2025-08-04 11:45:42.169787 - Buy Order: {'orderId': 'TEST-5091', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30015.71}
+2025-08-04 11:45:42.175800 - Sell Order: {'orderId': 'TEST-5327', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30732.22} | Profit: 4.23%
+2025-08-04 11:45:45.181158 - Buy Order: {'orderId': 'TEST-8640', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30359.61}
+2025-08-04 11:45:45.189058 - Sell Order: {'orderId': 'TEST-6837', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30280.7} | Profit: 2.73%
+2025-08-04 11:45:48.193131 - Buy Order: {'orderId': 'TEST-6794', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29689.83}
+2025-08-04 11:45:51.198808 - Buy Order: {'orderId': 'TEST-7104', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29640.9}
+2025-08-04 11:45:51.205398 - Sell Order: {'orderId': 'TEST-6647', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30694.71} | Profit: 4.50%
+2025-08-04 11:45:54.210934 - Buy Order: {'orderId': 'TEST-8806', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29332.98}
+2025-08-04 11:45:57.217782 - Buy Order: {'orderId': 'TEST-4894', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30434.12}
+2025-08-04 11:46:00.226306 - Buy Order: {'orderId': 'TEST-7976', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29948.26}
+2025-08-04 11:46:03.239433 - Buy Order: {'orderId': 'TEST-7349', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29589.25}
+2025-08-04 11:46:06.250486 - Buy Order: {'orderId': 'TEST-1818', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30601.09}
+2025-08-04 11:46:06.258487 - Sell Order: {'orderId': 'TEST-3655', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29149.92} | Profit: 2.86%
+2025-08-04 11:46:09.263498 - Buy Order: {'orderId': 'TEST-3916', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30582.7}
+2025-08-04 11:46:12.272516 - Buy Order: {'orderId': 'TEST-4812', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30427.62}
+2025-08-04 11:46:12.278955 - Sell Order: {'orderId': 'TEST-5012', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30685.38} | Profit: 2.80%
+2025-08-04 11:46:15.284497 - Buy Order: {'orderId': 'TEST-5966', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30869.11}
+2025-08-04 11:46:15.291220 - Sell Order: {'orderId': 'TEST-1424', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30411.02} | Profit: 5.74%
+2025-08-04 11:46:18.297130 - Buy Order: {'orderId': 'TEST-5251', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30510.9}
+2025-08-04 11:46:18.304074 - Sell Order: {'orderId': 'TEST-5743', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30554.38} | Profit: 4.88%
+2025-08-04 11:46:21.310170 - Buy Order: {'orderId': 'TEST-2730', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29705.29}
+2025-08-04 11:46:24.319481 - Buy Order: {'orderId': 'TEST-9900', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29370.46}
+2025-08-04 11:46:27.328323 - Buy Order: {'orderId': 'TEST-5493', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30246.63}
+2025-08-04 11:46:30.337632 - Buy Order: {'orderId': 'TEST-7313', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29377.91}
+2025-08-04 11:46:33.347668 - Buy Order: {'orderId': 'TEST-8039', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29967.54}
+2025-08-04 11:46:36.357554 - Buy Order: {'orderId': 'TEST-7487', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29049.1}
+2025-08-04 11:46:39.366385 - Buy Order: {'orderId': 'TEST-5293', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30044.81}
+2025-08-04 11:46:42.372714 - Buy Order: {'orderId': 'TEST-9770', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30665.27}
+2025-08-04 11:46:45.386525 - Buy Order: {'orderId': 'TEST-7368', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30738.64}
+2025-08-04 11:46:48.396143 - Buy Order: {'orderId': 'TEST-2706', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29911.45}
+2025-08-04 11:46:51.403843 - Buy Order: {'orderId': 'TEST-7954', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30141.97}
+2025-08-04 11:46:54.413419 - Buy Order: {'orderId': 'TEST-8191', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29131.56}
+2025-08-04 11:46:54.422292 - Sell Order: {'orderId': 'TEST-1238', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30336.12} | Profit: 2.65%
+2025-08-04 11:46:57.427427 - Buy Order: {'orderId': 'TEST-7906', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30037.16}
+2025-08-04 11:46:57.437882 - Sell Order: {'orderId': 'TEST-3172', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30363.86} | Profit: 3.18%
+2025-08-04 11:47:00.448330 - Buy Order: {'orderId': 'TEST-4010', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29827.66}
+2025-08-04 11:47:03.454898 - Buy Order: {'orderId': 'TEST-2740', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30640.86}
+2025-08-04 11:47:06.468424 - Buy Order: {'orderId': 'TEST-7728', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30133.87}
+2025-08-04 11:47:09.482869 - Buy Order: {'orderId': 'TEST-8114', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30044.28}
+2025-08-04 11:47:09.487448 - Sell Order: {'orderId': 'TEST-5989', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29230.9} | Profit: 5.80%
+2025-08-04 11:47:12.494961 - Buy Order: {'orderId': 'TEST-8877', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30479.96}
+2025-08-04 11:47:15.506747 - Buy Order: {'orderId': 'TEST-4812', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29114.59}
+2025-08-04 11:47:18.513853 - Buy Order: {'orderId': 'TEST-4942', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30098.71}
+2025-08-04 11:47:21.524584 - Buy Order: {'orderId': 'TEST-8371', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30858.69}
+2025-08-04 11:47:24.535168 - Buy Order: {'orderId': 'TEST-6777', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29395.82}
+2025-08-04 11:47:24.548294 - Sell Order: {'orderId': 'TEST-7776', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29560.3} | Profit: 6.02%
+2025-08-04 11:47:27.559458 - Buy Order: {'orderId': 'TEST-7132', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29607.93}
+2025-08-04 11:47:30.574399 - Buy Order: {'orderId': 'TEST-8605', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30380.87}
+2025-08-04 11:47:30.583163 - Sell Order: {'orderId': 'TEST-6069', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29953.0} | Profit: 5.36%
+2025-08-04 11:47:33.589415 - Buy Order: {'orderId': 'TEST-8025', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29418.77}
+2025-08-04 11:47:36.600608 - Buy Order: {'orderId': 'TEST-2494', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30945.34}
+2025-08-04 11:47:39.610586 - Buy Order: {'orderId': 'TEST-6645', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30102.37}
+2025-08-04 11:47:42.621115 - Buy Order: {'orderId': 'TEST-8797', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30599.59}
+2025-08-04 11:47:45.632348 - Buy Order: {'orderId': 'TEST-9826', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29754.95}
+2025-08-04 11:47:48.643183 - Buy Order: {'orderId': 'TEST-4241', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30519.52}
+2025-08-04 11:47:51.652203 - Buy Order: {'orderId': 'TEST-3954', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29307.79}
+2025-08-04 11:47:54.659944 - Buy Order: {'orderId': 'TEST-4770', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29537.0}
+2025-08-04 11:47:57.671625 - Buy Order: {'orderId': 'TEST-8776', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30370.43}
+2025-08-04 11:47:57.684772 - Sell Order: {'orderId': 'TEST-8273', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29810.88} | Profit: 3.55%
+2025-08-04 11:48:00.694413 - Buy Order: {'orderId': 'TEST-6248', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30493.4}
+2025-08-04 11:48:00.704328 - Sell Order: {'orderId': 'TEST-2701', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29493.75} | Profit: 2.07%
+2025-08-04 11:48:03.710725 - Buy Order: {'orderId': 'TEST-1172', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30337.32}
+2025-08-04 11:48:06.717153 - Buy Order: {'orderId': 'TEST-2921', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30399.62}
+2025-08-04 11:48:09.724171 - Buy Order: {'orderId': 'TEST-9979', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30002.68}
+2025-08-04 11:48:12.736338 - Buy Order: {'orderId': 'TEST-2715', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29156.18}
+2025-08-04 11:48:15.747126 - Buy Order: {'orderId': 'TEST-2183', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30280.56}
+2025-08-04 11:48:18.759570 - Buy Order: {'orderId': 'TEST-9410', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29854.6}
+2025-08-04 11:48:18.775884 - Sell Order: {'orderId': 'TEST-5769', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29310.85} | Profit: 2.24%
+2025-08-04 11:48:21.790780 - Buy Order: {'orderId': 'TEST-7401', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30257.98}
+2025-08-04 11:48:24.808004 - Buy Order: {'orderId': 'TEST-5314', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29588.31}
+2025-08-04 11:48:24.815590 - Sell Order: {'orderId': 'TEST-6218', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29973.96} | Profit: 3.23%
+2025-08-04 11:48:27.823437 - Buy Order: {'orderId': 'TEST-6135', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30547.81}
+2025-08-04 11:48:30.836114 - Buy Order: {'orderId': 'TEST-5264', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29975.75}
+2025-08-04 11:48:30.854989 - Sell Order: {'orderId': 'TEST-9901', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29852.91} | Profit: 5.05%
+2025-08-04 11:48:33.866085 - Buy Order: {'orderId': 'TEST-9332', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29805.37}
+2025-08-04 11:48:36.885291 - Buy Order: {'orderId': 'TEST-6617', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30595.52}
+2025-08-04 11:48:36.893656 - Sell Order: {'orderId': 'TEST-1502', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30620.59} | Profit: 5.12%
+2025-08-04 11:48:39.902163 - Buy Order: {'orderId': 'TEST-6715', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29071.59}
+2025-08-04 11:48:42.910468 - Buy Order: {'orderId': 'TEST-3919', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30926.8}
+2025-08-04 11:48:45.920315 - Buy Order: {'orderId': 'TEST-3512', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29416.85}
+2025-08-04 11:48:48.930453 - Buy Order: {'orderId': 'TEST-9878', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30631.12}
+2025-08-04 11:48:48.943652 - Sell Order: {'orderId': 'TEST-6383', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30420.66} | Profit: 6.24%
+2025-08-04 11:48:51.956792 - Buy Order: {'orderId': 'TEST-6574', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30149.31}
+2025-08-04 11:48:54.977582 - Buy Order: {'orderId': 'TEST-5534', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30739.57}
+2025-08-04 11:48:57.994191 - Buy Order: {'orderId': 'TEST-8181', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30846.3}
+2025-08-04 11:49:01.002405 - Buy Order: {'orderId': 'TEST-8366', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30022.89}
+2025-08-04 11:49:04.012272 - Buy Order: {'orderId': 'TEST-1500', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30211.04}
+2025-08-04 11:49:07.024228 - Buy Order: {'orderId': 'TEST-2942', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30810.69}
+2025-08-04 11:49:10.034173 - Buy Order: {'orderId': 'TEST-8908', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30096.91}
+2025-08-04 11:49:13.042414 - Buy Order: {'orderId': 'TEST-4173', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29431.66}
+2025-08-04 11:49:16.055527 - Buy Order: {'orderId': 'TEST-6497', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29723.01}
+2025-08-04 11:49:19.067752 - Buy Order: {'orderId': 'TEST-8957', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30376.74}
+2025-08-04 11:49:22.078064 - Buy Order: {'orderId': 'TEST-5370', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29215.89}
+2025-08-04 11:49:22.094530 - Sell Order: {'orderId': 'TEST-4673', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30658.68} | Profit: 3.31%
+2025-08-04 11:49:25.106477 - Buy Order: {'orderId': 'TEST-2630', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30318.54}
+2025-08-04 11:49:28.146583 - Buy Order: {'orderId': 'TEST-5724', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30889.91}
+2025-08-04 11:49:31.164925 - Buy Order: {'orderId': 'TEST-9072', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30679.4}
+2025-08-04 11:49:34.177345 - Buy Order: {'orderId': 'TEST-9921', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29185.87}
+2025-08-04 11:49:37.208104 - Buy Order: {'orderId': 'TEST-5197', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29913.7}
+2025-08-04 11:49:40.220343 - Buy Order: {'orderId': 'TEST-5828', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29063.5}
+2025-08-04 11:49:40.230271 - Sell Order: {'orderId': 'TEST-6702', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30436.38} | Profit: 4.11%
+2025-08-04 11:49:43.238498 - Buy Order: {'orderId': 'TEST-6451', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29923.32}
+2025-08-04 11:49:46.250670 - Buy Order: {'orderId': 'TEST-2093', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29281.98}
+2025-08-04 11:49:49.261670 - Buy Order: {'orderId': 'TEST-5089', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29954.94}
+2025-08-04 11:49:49.276833 - Sell Order: {'orderId': 'TEST-3625', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30046.38} | Profit: 3.09%
+2025-08-04 11:49:52.286993 - Buy Order: {'orderId': 'TEST-1321', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29250.71}
+2025-08-04 11:49:55.297274 - Buy Order: {'orderId': 'TEST-7069', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29686.4}
+2025-08-04 11:49:55.306878 - Sell Order: {'orderId': 'TEST-2841', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29821.51} | Profit: 4.45%
+2025-08-04 11:49:58.315961 - Buy Order: {'orderId': 'TEST-6032', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29772.95}
+2025-08-04 11:49:58.326929 - Sell Order: {'orderId': 'TEST-7201', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30714.94} | Profit: 2.87%
+2025-08-04 11:50:01.335492 - Buy Order: {'orderId': 'TEST-7443', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30795.86}
+2025-08-04 11:50:04.346795 - Buy Order: {'orderId': 'TEST-3454', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30067.31}
+2025-08-04 11:50:07.358324 - Buy Order: {'orderId': 'TEST-2841', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29021.01}
+2025-08-04 11:50:10.371525 - Buy Order: {'orderId': 'TEST-1983', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29038.26}
+2025-08-04 11:50:13.383962 - Buy Order: {'orderId': 'TEST-2979', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30528.06}
+2025-08-04 11:50:16.396904 - Buy Order: {'orderId': 'TEST-2777', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29345.98}
+2025-08-04 11:50:19.414630 - Buy Order: {'orderId': 'TEST-8048', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29573.54}
+2025-08-04 11:50:22.432643 - Buy Order: {'orderId': 'TEST-1020', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30121.27}
+2025-08-04 11:50:22.442649 - Sell Order: {'orderId': 'TEST-2285', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29240.07} | Profit: 2.32%
+2025-08-04 11:50:25.454637 - Buy Order: {'orderId': 'TEST-4628', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29459.82}
+2025-08-04 11:50:28.476501 - Buy Order: {'orderId': 'TEST-9752', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30439.9}
+2025-08-04 11:50:31.491415 - Buy Order: {'orderId': 'TEST-4685', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30700.23}
+2025-08-04 11:50:34.500095 - Buy Order: {'orderId': 'TEST-5085', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30421.41}
+2025-08-04 11:50:34.508577 - Sell Order: {'orderId': 'TEST-5462', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30108.42} | Profit: 3.11%
+2025-08-04 11:50:37.517837 - Buy Order: {'orderId': 'TEST-4647', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29456.23}
+2025-08-04 11:50:40.532315 - Buy Order: {'orderId': 'TEST-2734', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30714.46}
+2025-08-04 11:50:43.546836 - Buy Order: {'orderId': 'TEST-9031', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29892.02}
+2025-08-04 11:50:43.555351 - Sell Order: {'orderId': 'TEST-2651', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29364.14} | Profit: 3.36%
+2025-08-04 11:50:46.565918 - Buy Order: {'orderId': 'TEST-8177', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29794.77}
+2025-08-04 11:50:49.578572 - Buy Order: {'orderId': 'TEST-9665', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30936.13}
+2025-08-04 11:50:52.592447 - Buy Order: {'orderId': 'TEST-7147', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29866.76}
+2025-08-04 11:50:52.603776 - Sell Order: {'orderId': 'TEST-6391', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29343.29} | Profit: 5.06%
+2025-08-04 11:50:55.613230 - Buy Order: {'orderId': 'TEST-4332', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29149.16}
+2025-08-04 11:50:58.634079 - Buy Order: {'orderId': 'TEST-1954', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30507.91}
+2025-08-04 11:51:01.649383 - Buy Order: {'orderId': 'TEST-9161', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29462.06}
+2025-08-04 11:51:04.665001 - Buy Order: {'orderId': 'TEST-1860', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29010.37}
+2025-08-04 11:51:07.679412 - Buy Order: {'orderId': 'TEST-5158', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30052.93}
+2025-08-04 11:51:10.693256 - Buy Order: {'orderId': 'TEST-3996', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30463.43}
+2025-08-04 11:51:10.704591 - Sell Order: {'orderId': 'TEST-4774', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30905.79} | Profit: 4.36%
+2025-08-04 11:51:13.714249 - Buy Order: {'orderId': 'TEST-5623', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30609.63}
+2025-08-04 11:51:16.729998 - Buy Order: {'orderId': 'TEST-7445', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29625.69}
+2025-08-04 11:51:19.742605 - Buy Order: {'orderId': 'TEST-8711', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30212.05}
+2025-08-04 11:51:19.750871 - Sell Order: {'orderId': 'TEST-6751', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30275.75} | Profit: 3.03%
+2025-08-04 11:51:22.761791 - Buy Order: {'orderId': 'TEST-7005', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29543.29}
+2025-08-04 11:51:25.776427 - Buy Order: {'orderId': 'TEST-2905', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29344.07}
+2025-08-04 11:51:28.788510 - Buy Order: {'orderId': 'TEST-5408', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29197.29}
+2025-08-04 11:51:31.804904 - Buy Order: {'orderId': 'TEST-5290', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30818.94}
+2025-08-04 11:51:34.821098 - Buy Order: {'orderId': 'TEST-5854', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30125.43}
+2025-08-04 11:51:37.837146 - Buy Order: {'orderId': 'TEST-2547', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30036.97}
+2025-08-04 11:51:40.851008 - Buy Order: {'orderId': 'TEST-6343', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30583.35}
+2025-08-04 11:51:43.865820 - Buy Order: {'orderId': 'TEST-5224', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30949.22}
+2025-08-04 11:51:43.878762 - Sell Order: {'orderId': 'TEST-2723', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30765.69} | Profit: 4.71%
+2025-08-04 11:51:46.888762 - Buy Order: {'orderId': 'TEST-6152', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30673.47}
+2025-08-04 11:51:46.901985 - Sell Order: {'orderId': 'TEST-8524', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30453.15} | Profit: 5.79%
+2025-08-04 11:51:49.915320 - Buy Order: {'orderId': 'TEST-9019', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30123.68}
+2025-08-04 11:51:52.938955 - Buy Order: {'orderId': 'TEST-6632', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30896.71}
+2025-08-04 11:51:55.961424 - Buy Order: {'orderId': 'TEST-7602', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30305.64}
+2025-08-04 11:51:58.973769 - Buy Order: {'orderId': 'TEST-2808', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29041.36}
+2025-08-04 11:52:01.985131 - Buy Order: {'orderId': 'TEST-1057', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29449.37}
+2025-08-04 11:52:05.007708 - Buy Order: {'orderId': 'TEST-5155', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30571.09}
+2025-08-04 11:52:08.030717 - Buy Order: {'orderId': 'TEST-2111', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29088.72}
+2025-08-04 11:52:11.053431 - Buy Order: {'orderId': 'TEST-2353', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30044.23}
+2025-08-04 11:52:14.074028 - Buy Order: {'orderId': 'TEST-1284', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29091.08}
+2025-08-04 11:52:14.085452 - Sell Order: {'orderId': 'TEST-1240', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30344.58} | Profit: 4.25%
+2025-08-04 11:52:17.096498 - Buy Order: {'orderId': 'TEST-6974', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29232.45}
+2025-08-04 11:52:20.121980 - Buy Order: {'orderId': 'TEST-9105', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30302.3}
+2025-08-04 11:52:23.133038 - Buy Order: {'orderId': 'TEST-9154', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30419.68}
+2025-08-04 11:52:26.154167 - Buy Order: {'orderId': 'TEST-6974', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29459.26}
+2025-08-04 11:52:29.169160 - Buy Order: {'orderId': 'TEST-1480', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30231.87}
+2025-08-04 11:52:32.184797 - Buy Order: {'orderId': 'TEST-5176', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30704.47}
+2025-08-04 11:52:35.200618 - Buy Order: {'orderId': 'TEST-3468', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29572.39}
+2025-08-04 11:52:35.213326 - Sell Order: {'orderId': 'TEST-9653', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29167.09} | Profit: 3.52%
+2025-08-04 11:52:38.224423 - Buy Order: {'orderId': 'TEST-5144', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29917.9}
+2025-08-04 11:52:41.238921 - Buy Order: {'orderId': 'TEST-3052', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29629.43}
+2025-08-04 11:52:41.248364 - Sell Order: {'orderId': 'TEST-3510', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30767.55} | Profit: 4.15%
+2025-08-04 11:52:44.260478 - Buy Order: {'orderId': 'TEST-2101', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29404.09}
+2025-08-04 11:52:47.277297 - Buy Order: {'orderId': 'TEST-9360', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29426.52}
+2025-08-04 11:52:50.306902 - Buy Order: {'orderId': 'TEST-9592', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29831.33}
+2025-08-04 11:52:53.320084 - Buy Order: {'orderId': 'TEST-4205', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30953.06}
+2025-08-04 11:52:56.341567 - Buy Order: {'orderId': 'TEST-9471', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29071.96}
+2025-08-04 11:52:59.358693 - Buy Order: {'orderId': 'TEST-3405', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29648.22}
+2025-08-04 11:53:02.377779 - Buy Order: {'orderId': 'TEST-8590', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29248.91}
+2025-08-04 11:53:05.396391 - Buy Order: {'orderId': 'TEST-5665', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29400.74}
+2025-08-04 11:53:05.410750 - Sell Order: {'orderId': 'TEST-5230', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29144.91} | Profit: 2.33%
+2025-08-04 11:53:08.422310 - Buy Order: {'orderId': 'TEST-3066', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30907.28}
+2025-08-04 11:53:08.434756 - Sell Order: {'orderId': 'TEST-1312', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29325.4} | Profit: 2.65%
+2025-08-04 11:53:11.447511 - Buy Order: {'orderId': 'TEST-3934', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29310.65}
+2025-08-04 11:53:11.466567 - Sell Order: {'orderId': 'TEST-2252', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29911.4} | Profit: 2.12%
+2025-08-04 11:53:14.478960 - Buy Order: {'orderId': 'TEST-2852', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29196.62}
+2025-08-04 11:53:17.495951 - Buy Order: {'orderId': 'TEST-6369', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29151.06}
+2025-08-04 11:53:20.512760 - Buy Order: {'orderId': 'TEST-4581', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30458.2}
+2025-08-04 11:53:20.527134 - Sell Order: {'orderId': 'TEST-6621', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29635.4} | Profit: 2.86%
+2025-08-04 11:53:23.539732 - Buy Order: {'orderId': 'TEST-8889', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29493.48}
+2025-08-04 11:53:26.555616 - Buy Order: {'orderId': 'TEST-4144', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30976.48}
+2025-08-04 11:53:26.567813 - Sell Order: {'orderId': 'TEST-7758', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30158.24} | Profit: 5.03%
+2025-08-04 11:53:29.581942 - Buy Order: {'orderId': 'TEST-7459', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30102.7}
+2025-08-04 11:53:32.599892 - Buy Order: {'orderId': 'TEST-2601', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29487.39}
+2025-08-04 11:53:35.616449 - Buy Order: {'orderId': 'TEST-5150', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29094.56}
+2025-08-04 11:53:38.632784 - Buy Order: {'orderId': 'TEST-4442', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29637.02}
+2025-08-04 11:53:41.663249 - Buy Order: {'orderId': 'TEST-4274', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30341.11}
+2025-08-04 11:53:44.680568 - Buy Order: {'orderId': 'TEST-9969', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29852.84}
+2025-08-04 11:53:47.697738 - Buy Order: {'orderId': 'TEST-6306', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29634.72}
+2025-08-04 11:53:47.719244 - Sell Order: {'orderId': 'TEST-9004', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30550.15} | Profit: 2.08%
+2025-08-04 11:53:50.732008 - Buy Order: {'orderId': 'TEST-6551', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29475.99}
+2025-08-04 11:53:53.750129 - Buy Order: {'orderId': 'TEST-1824', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30017.52}
+2025-08-04 11:53:56.771843 - Buy Order: {'orderId': 'TEST-7611', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29375.71}
+2025-08-04 11:53:59.801838 - Buy Order: {'orderId': 'TEST-3166', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30852.43}
+2025-08-04 11:54:02.822774 - Buy Order: {'orderId': 'TEST-1106', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29045.87}
+2025-08-04 11:54:05.846325 - Buy Order: {'orderId': 'TEST-1413', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30305.69}
+2025-08-04 11:54:08.863338 - Buy Order: {'orderId': 'TEST-6978', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30063.67}
+2025-08-04 11:54:11.879714 - Buy Order: {'orderId': 'TEST-5352', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29910.37}
+2025-08-04 11:54:11.893687 - Sell Order: {'orderId': 'TEST-8885', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29743.61} | Profit: 5.25%
+2025-08-04 11:54:14.906398 - Buy Order: {'orderId': 'TEST-5398', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30681.95}
+2025-08-04 11:54:14.919884 - Sell Order: {'orderId': 'TEST-2768', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30514.43} | Profit: 4.55%
+2025-08-04 11:54:17.932085 - Buy Order: {'orderId': 'TEST-8972', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29817.44}
+2025-08-04 11:54:20.958741 - Buy Order: {'orderId': 'TEST-2548', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29028.31}
+2025-08-04 11:54:23.972965 - Buy Order: {'orderId': 'TEST-3953', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30713.96}
+2025-08-04 11:54:23.986592 - Sell Order: {'orderId': 'TEST-1452', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29598.78} | Profit: 3.03%
+2025-08-04 11:54:26.998013 - Buy Order: {'orderId': 'TEST-1801', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30817.4}
+2025-08-04 11:54:27.010375 - Sell Order: {'orderId': 'TEST-6033', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29789.66} | Profit: 2.90%
+2025-08-04 11:54:30.023468 - Buy Order: {'orderId': 'TEST-1352', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29262.28}
+2025-08-04 11:54:33.049587 - Buy Order: {'orderId': 'TEST-7566', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29365.81}
+2025-08-04 11:54:33.069666 - Sell Order: {'orderId': 'TEST-9357', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30431.35} | Profit: 2.76%
+2025-08-04 11:54:36.083382 - Buy Order: {'orderId': 'TEST-7079', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29403.28}
+2025-08-04 11:54:39.112307 - Buy Order: {'orderId': 'TEST-2339', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29498.32}
+2025-08-04 11:54:42.127690 - Buy Order: {'orderId': 'TEST-5570', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29517.74}
+2025-08-04 11:54:42.140459 - Sell Order: {'orderId': 'TEST-4790', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30256.81} | Profit: 2.89%
+2025-08-04 11:54:45.153321 - Buy Order: {'orderId': 'TEST-9875', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30023.55}
+2025-08-04 11:54:48.173220 - Buy Order: {'orderId': 'TEST-3083', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29623.2}
+2025-08-04 11:54:51.189628 - Buy Order: {'orderId': 'TEST-7351', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30712.05}
+2025-08-04 11:54:54.212696 - Buy Order: {'orderId': 'TEST-6604', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29486.1}
+2025-08-04 11:54:57.264383 - Buy Order: {'orderId': 'TEST-8924', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29939.45}
+2025-08-04 11:55:00.301295 - Buy Order: {'orderId': 'TEST-6131', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29330.66}
+2025-08-04 11:55:00.315038 - Sell Order: {'orderId': 'TEST-4755', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30684.28} | Profit: 3.71%
+2025-08-04 11:55:03.329414 - Buy Order: {'orderId': 'TEST-7167', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29832.95}
+2025-08-04 11:55:06.347612 - Buy Order: {'orderId': 'TEST-3433', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30162.89}
+2025-08-04 11:55:06.377448 - Sell Order: {'orderId': 'TEST-6737', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30597.52} | Profit: 2.19%
+2025-08-04 11:55:09.392687 - Buy Order: {'orderId': 'TEST-5318', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29484.21}
+2025-08-04 11:55:12.405831 - Buy Order: {'orderId': 'TEST-4529', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30317.98}
+2025-08-04 11:55:15.425699 - Buy Order: {'orderId': 'TEST-3201', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29557.79}
+2025-08-04 11:55:18.443952 - Buy Order: {'orderId': 'TEST-9286', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29686.62}
+2025-08-04 11:55:21.463508 - Buy Order: {'orderId': 'TEST-5597', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29661.93}
+2025-08-04 11:55:24.483124 - Buy Order: {'orderId': 'TEST-5138', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29562.98}
+2025-08-04 11:55:24.498156 - Sell Order: {'orderId': 'TEST-3554', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30333.04} | Profit: 5.28%
+2025-08-04 11:55:27.512579 - Buy Order: {'orderId': 'TEST-3454', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29113.03}
+2025-08-04 11:55:30.534308 - Buy Order: {'orderId': 'TEST-1147', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29565.66}
+2025-08-04 11:55:33.568542 - Buy Order: {'orderId': 'TEST-4684', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30401.16}
+2025-08-04 11:55:33.582731 - Sell Order: {'orderId': 'TEST-6412', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29416.02} | Profit: 2.13%
+2025-08-04 11:55:36.596287 - Buy Order: {'orderId': 'TEST-1128', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29459.3}
+2025-08-04 11:55:39.625875 - Buy Order: {'orderId': 'TEST-9209', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30043.4}
+2025-08-04 11:55:42.644948 - Buy Order: {'orderId': 'TEST-9787', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30396.86}
+2025-08-04 11:55:45.663694 - Buy Order: {'orderId': 'TEST-4390', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30293.24}
+2025-08-04 11:55:48.679413 - Buy Order: {'orderId': 'TEST-8813', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30886.02}
+2025-08-04 11:55:51.695253 - Buy Order: {'orderId': 'TEST-2363', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29505.73}
+2025-08-04 11:55:51.707826 - Sell Order: {'orderId': 'TEST-3273', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29311.26} | Profit: 4.17%
+2025-08-04 11:55:54.722638 - Buy Order: {'orderId': 'TEST-8159', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30836.33}
+2025-08-04 11:55:57.742450 - Buy Order: {'orderId': 'TEST-1904', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29191.83}
+2025-08-04 11:56:00.769880 - Buy Order: {'orderId': 'TEST-8904', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29414.0}
+2025-08-04 11:56:03.787296 - Buy Order: {'orderId': 'TEST-6048', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30951.44}
+2025-08-04 11:56:06.814171 - Buy Order: {'orderId': 'TEST-6582', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30906.17}
+2025-08-04 11:56:09.833241 - Buy Order: {'orderId': 'TEST-3921', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30788.02}
+2025-08-04 11:56:12.852371 - Buy Order: {'orderId': 'TEST-2528', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29969.95}
+2025-08-04 11:56:15.868776 - Buy Order: {'orderId': 'TEST-9807', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30965.83}
+2025-08-04 11:56:18.886419 - Buy Order: {'orderId': 'TEST-5082', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30109.15}
+2025-08-04 11:56:21.904992 - Buy Order: {'orderId': 'TEST-3518', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29055.74}
+2025-08-04 11:56:21.923646 - Sell Order: {'orderId': 'TEST-1042', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29447.9} | Profit: 2.59%
+2025-08-04 11:56:24.943698 - Buy Order: {'orderId': 'TEST-5621', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30451.28}
+2025-08-04 11:56:27.959251 - Buy Order: {'orderId': 'TEST-7635', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29381.54}
+2025-08-04 11:56:27.975104 - Sell Order: {'orderId': 'TEST-7466', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29560.81} | Profit: 4.07%
+2025-08-04 11:56:30.989704 - Buy Order: {'orderId': 'TEST-6863', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29520.35}
+2025-08-04 11:56:34.008635 - Buy Order: {'orderId': 'TEST-7088', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30796.31}
+2025-08-04 11:56:37.026103 - Buy Order: {'orderId': 'TEST-9136', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29330.48}
+2025-08-04 11:56:40.046156 - Buy Order: {'orderId': 'TEST-9313', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30319.93}
+2025-08-04 11:56:40.059357 - Sell Order: {'orderId': 'TEST-3257', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29059.38} | Profit: 6.01%
+2025-08-04 11:56:43.072616 - Buy Order: {'orderId': 'TEST-4522', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30243.93}
+2025-08-04 11:56:43.087783 - Sell Order: {'orderId': 'TEST-4725', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30369.32} | Profit: 4.46%
+2025-08-04 11:56:46.103390 - Buy Order: {'orderId': 'TEST-9405', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30584.62}
+2025-08-04 11:56:49.116718 - Buy Order: {'orderId': 'TEST-6771', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30309.21}
+2025-08-04 11:56:52.134544 - Buy Order: {'orderId': 'TEST-1400', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30718.09}
+2025-08-04 11:56:52.162023 - Sell Order: {'orderId': 'TEST-3972', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29177.48} | Profit: 2.96%
+2025-08-04 11:56:55.178749 - Buy Order: {'orderId': 'TEST-1595', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30659.86}
+2025-08-04 11:56:55.195045 - Sell Order: {'orderId': 'TEST-6789', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30162.42} | Profit: 2.27%
+2025-08-04 11:58:31.929294 - Buy Order: {'orderId': 'TEST-1467', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29967.17}
+2025-08-04 11:58:34.947103 - Buy Order: {'orderId': 'TEST-5862', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30370.98}
+2025-08-04 11:58:34.981293 - Sell Order: {'orderId': 'TEST-9789', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30443.89} | Profit: 5.74%
+2025-08-04 11:58:37.999979 - Buy Order: {'orderId': 'TEST-9153', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30635.72}
+2025-08-04 11:58:38.017161 - Sell Order: {'orderId': 'TEST-4730', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30923.36} | Profit: 4.70%
+2025-08-04 11:58:41.032471 - Buy Order: {'orderId': 'TEST-8678', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30025.45}
+2025-08-04 11:58:44.052569 - Buy Order: {'orderId': 'TEST-9546', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30515.03}
+2025-08-04 11:58:44.072138 - Sell Order: {'orderId': 'TEST-2711', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30804.02} | Profit: 5.39%
+2025-08-04 11:58:47.089075 - Buy Order: {'orderId': 'TEST-6222', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29957.2}
+2025-08-04 11:58:50.126372 - Buy Order: {'orderId': 'TEST-2551', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29513.6}
+2025-08-04 11:58:53.155005 - Buy Order: {'orderId': 'TEST-5062', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30705.79}
+2025-08-04 11:58:56.171828 - Buy Order: {'orderId': 'TEST-8506', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29362.88}
+2025-08-04 11:58:59.189359 - Buy Order: {'orderId': 'TEST-5521', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29887.96}
+2025-08-04 11:58:59.223380 - Sell Order: {'orderId': 'TEST-3678', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29446.56} | Profit: 3.22%
+2025-08-04 11:59:02.242840 - Buy Order: {'orderId': 'TEST-8574', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30215.71}
+2025-08-04 11:59:05.272296 - Buy Order: {'orderId': 'TEST-8706', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29695.17}
+2025-08-04 11:59:08.301607 - Buy Order: {'orderId': 'TEST-1522', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29946.68}
+2025-08-04 11:59:11.322913 - Buy Order: {'orderId': 'TEST-1324', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30870.86}
+2025-08-04 11:59:14.356172 - Buy Order: {'orderId': 'TEST-4023', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29720.58}
+2025-08-04 11:59:14.370133 - Sell Order: {'orderId': 'TEST-5555', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30735.63} | Profit: 2.07%
+2025-08-04 11:59:17.386924 - Buy Order: {'orderId': 'TEST-6357', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29667.4}
+2025-08-04 11:59:20.415230 - Buy Order: {'orderId': 'TEST-4502', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30615.47}
+2025-08-04 11:59:23.447365 - Buy Order: {'orderId': 'TEST-4572', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29887.3}
+2025-08-04 11:59:23.465739 - Sell Order: {'orderId': 'TEST-3823', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30780.35} | Profit: 5.76%
+2025-08-04 11:59:26.482644 - Buy Order: {'orderId': 'TEST-7924', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29479.56}
+2025-08-04 11:59:29.503344 - Buy Order: {'orderId': 'TEST-6766', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29364.61}
+2025-08-04 11:59:32.523057 - Buy Order: {'orderId': 'TEST-4568', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30983.27}
+2025-08-04 11:59:32.538411 - Sell Order: {'orderId': 'TEST-4061', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29293.05} | Profit: 2.14%
+2025-08-04 11:59:35.552457 - Buy Order: {'orderId': 'TEST-2129', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30584.41}
+2025-08-04 11:59:38.568593 - Buy Order: {'orderId': 'TEST-8252', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30061.02}
+2025-08-04 11:59:38.586626 - Sell Order: {'orderId': 'TEST-8280', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29637.65} | Profit: 3.99%
+2025-08-04 11:59:41.605873 - Buy Order: {'orderId': 'TEST-5739', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29825.26}
+2025-08-04 11:59:44.627248 - Buy Order: {'orderId': 'TEST-5168', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29852.11}
+2025-08-04 11:59:47.648350 - Buy Order: {'orderId': 'TEST-9924', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30441.27}
+2025-08-04 11:59:47.662449 - Sell Order: {'orderId': 'TEST-8370', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30043.91} | Profit: 3.09%
+2025-08-04 11:59:50.681101 - Buy Order: {'orderId': 'TEST-7730', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30819.58}
+2025-08-04 11:59:53.699541 - Buy Order: {'orderId': 'TEST-4971', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30469.09}
+2025-08-04 11:59:56.736693 - Buy Order: {'orderId': 'TEST-1234', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29041.73}
+2025-08-04 11:59:59.755861 - Buy Order: {'orderId': 'TEST-9528', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30759.91}
+2025-08-04 12:00:02.778715 - Buy Order: {'orderId': 'TEST-8558', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30790.25}
+2025-08-04 12:00:05.795053 - Buy Order: {'orderId': 'TEST-6599', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30616.76}
+2025-08-04 12:00:05.816894 - Sell Order: {'orderId': 'TEST-1347', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29309.33} | Profit: 5.70%
+2025-08-04 12:00:08.837427 - Buy Order: {'orderId': 'TEST-5822', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30050.21}
+2025-08-04 12:00:11.854894 - Buy Order: {'orderId': 'TEST-3473', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30975.65}
+2025-08-04 12:00:14.874278 - Buy Order: {'orderId': 'TEST-9982', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29703.42}
+2025-08-04 12:00:17.894343 - Buy Order: {'orderId': 'TEST-1384', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29128.51}
+2025-08-04 12:00:20.929198 - Buy Order: {'orderId': 'TEST-1743', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29011.58}
+2025-08-04 12:00:20.948890 - Sell Order: {'orderId': 'TEST-6537', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29659.96} | Profit: 3.04%
+2025-08-04 12:00:23.965764 - Buy Order: {'orderId': 'TEST-6748', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29894.94}
+2025-08-04 12:00:26.987702 - Buy Order: {'orderId': 'TEST-8827', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29361.11}
+2025-08-04 12:00:30.005430 - Buy Order: {'orderId': 'TEST-4599', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30484.42}
+2025-08-04 12:00:33.025354 - Buy Order: {'orderId': 'TEST-7678', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30634.59}
+2025-08-04 12:00:33.054369 - Sell Order: {'orderId': 'TEST-8180', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30384.39} | Profit: 6.28%
+2025-08-04 12:00:36.073363 - Buy Order: {'orderId': 'TEST-4367', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29798.67}
+2025-08-04 12:00:39.096486 - Buy Order: {'orderId': 'TEST-3881', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30509.88}
+2025-08-04 12:00:39.112004 - Sell Order: {'orderId': 'TEST-6811', 'status': 'filled', 'side': 'sell', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29553.4} | Profit: 4.22%
+2025-08-04 12:00:42.129159 - Buy Order: {'orderId': 'TEST-4662', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30290.27}
+2025-08-04 12:00:45.148133 - Buy Order: {'orderId': 'TEST-2751', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30994.88}
+2025-08-04 12:00:48.166275 - Buy Order: {'orderId': 'TEST-3296', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30449.27}
+2025-08-04 12:00:51.187235 - Buy Order: {'orderId': 'TEST-2481', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 29761.18}
+2025-08-04 12:00:54.204514 - Buy Order: {'orderId': 'TEST-7655', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30908.81}
+2025-08-04 12:00:57.222893 - Buy Order: {'orderId': 'TEST-7289', 'status': 'filled', 'side': 'buy', 'market': 'BTC-EUR', 'amount': '0.001', 'price': 30051.56}

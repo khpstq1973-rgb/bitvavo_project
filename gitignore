@@ -1,0 +1,46 @@
+# ========================
+# Python cache & bytecode
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ========================
+# Virtual environments
+# ========================
+env/
+venv/
+.venv/
+
+# ========================
+# Logs & temp files
+# ========================
+*.log
+*.tmp
+*.temp
+
+# ========================
+# Config files (Sensitive)
+# ========================
+config.json
+*.env
+
+# ========================
+# OS-specific files
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# IDE & editor files
+# ========================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ========================
+# Backups
+# ========================
+*.bak
+*.old

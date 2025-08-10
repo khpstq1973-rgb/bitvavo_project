@@ -1,0 +1,4199 @@
+[
+  {
+    "time": "2025-08-04T11:44:29.965490",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29072.23,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5275",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:44:29.967444",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30305.0,
+    "amount": 0.001,
+    "profit_percent": 4.24,
+    "response": {
+      "orderId": "TEST-3543",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:44:32.972000",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29772.42,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8967",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:44:35.978647",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30685.0,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5623",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:44:38.985098",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29829.01,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9586",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:44:41.991164",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29934.0,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4436",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:44:44.998926",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29065.1,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2697",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:44:45.007359",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30076.4,
+    "amount": 0.001,
+    "profit_percent": 3.48,
+    "response": {
+      "orderId": "TEST-4660",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:44:48.014448",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30499.07,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8392",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:44:51.022040",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29046.96,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8621",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:44:51.030291",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30673.31,
+    "amount": 0.001,
+    "profit_percent": 5.6,
+    "response": {
+      "orderId": "TEST-7397",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:44:54.036996",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30620.78,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3980",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:44:57.045203",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30611.14,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4375",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:00.052630",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30465.68,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5901",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:03.057786",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30731.11,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1922",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:06.065229",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30407.36,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3033",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:09.075243",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30073.23,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8307",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:12.081232",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30843.54,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3696",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:15.089088",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30150.73,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3774",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:18.099267",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29140.33,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3606",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:18.106157",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30011.14,
+    "amount": 0.001,
+    "profit_percent": 2.99,
+    "response": {
+      "orderId": "TEST-5654",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:21.110875",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29574.26,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2866",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:24.117718",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30294.01,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5168",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:27.124422",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29094.19,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7962",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:27.132059",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30731.31,
+    "amount": 0.001,
+    "profit_percent": 5.63,
+    "response": {
+      "orderId": "TEST-6355",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:30.140849",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30946.2,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6388",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:33.145225",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29532.47,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9258",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:36.151263",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29828.16,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3550",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:39.158821",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29075.82,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5269",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:39.165314",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30797.4,
+    "amount": 0.001,
+    "profit_percent": 5.92,
+    "response": {
+      "orderId": "TEST-8528",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:42.171051",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29475.21,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5091",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:42.176261",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30721.25,
+    "amount": 0.001,
+    "profit_percent": 4.23,
+    "response": {
+      "orderId": "TEST-5327",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:45.182303",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30011.93,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8640",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:45.189536",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30832.51,
+    "amount": 0.001,
+    "profit_percent": 2.73,
+    "response": {
+      "orderId": "TEST-6837",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:48.193607",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29479.08,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6794",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:51.199962",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29420.84,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7104",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:51.206053",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30744.73,
+    "amount": 0.001,
+    "profit_percent": 4.5,
+    "response": {
+      "orderId": "TEST-6647",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:54.212139",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30269.1,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8806",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:45:57.218873",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29733.09,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4894",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:00.228396",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29656.49,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7976",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:03.240643",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29113.96,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7349",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:06.251947",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29711.95,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1818",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:06.258936",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30562.4,
+    "amount": 0.001,
+    "profit_percent": 2.86,
+    "response": {
+      "orderId": "TEST-3655",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:09.264642",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30840.59,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3916",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:12.273711",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29733.25,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4812",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:12.279522",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30567.01,
+    "amount": 0.001,
+    "profit_percent": 2.8,
+    "response": {
+      "orderId": "TEST-5012",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:15.285593",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29000.11,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5966",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:15.291819",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30665.45,
+    "amount": 0.001,
+    "profit_percent": 5.74,
+    "response": {
+      "orderId": "TEST-1424",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:18.298438",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29158.66,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5251",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:18.304711",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30582.33,
+    "amount": 0.001,
+    "profit_percent": 4.88,
+    "response": {
+      "orderId": "TEST-5743",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:21.311724",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29796.27,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2730",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:24.320644",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30213.66,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9900",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:27.329453",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29116.13,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5493",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:30.338772",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30359.03,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7313",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:33.348892",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29605.89,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8039",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:36.358794",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29993.19,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7487",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:39.366896",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29742.71,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5293",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:42.374007",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29593.56,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9770",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:45.387466",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30991.88,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7368",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:48.396618",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29339.17,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2706",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:51.405002",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30707.51,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7954",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:54.414600",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29893.46,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8191",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:54.422725",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30685.05,
+    "amount": 0.001,
+    "profit_percent": 2.65,
+    "response": {
+      "orderId": "TEST-1238",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:57.428401",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29526.76,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7906",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:46:57.439643",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30465.87,
+    "amount": 0.001,
+    "profit_percent": 3.18,
+    "response": {
+      "orderId": "TEST-3172",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:00.448826",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29854.57,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4010",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:03.455975",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30240.81,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2740",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:06.469588",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29442.56,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7728",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:09.483301",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29033.82,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8114",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:09.488519",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30717.46,
+    "amount": 0.001,
+    "profit_percent": 5.8,
+    "response": {
+      "orderId": "TEST-5989",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:12.496133",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30656.4,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8877",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:15.507163",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29736.72,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4812",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:18.515023",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30624.46,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4942",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:21.525974",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30041.79,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8371",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:24.536169",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29021.49,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6777",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:24.549329",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30768.02,
+    "amount": 0.001,
+    "profit_percent": 6.02,
+    "response": {
+      "orderId": "TEST-7776",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:27.560580",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30543.9,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7132",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:30.575706",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29291.62,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8605",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:30.583664",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30860.32,
+    "amount": 0.001,
+    "profit_percent": 5.36,
+    "response": {
+      "orderId": "TEST-6069",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:33.590577",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30621.94,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8025",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:36.602109",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30169.04,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2494",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:39.611744",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30445.32,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6645",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:42.622750",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29135.08,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8797",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:45.633502",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29899.67,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9826",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:48.644594",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29458.93,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4241",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:51.652744",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30170.02,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3954",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:54.661111",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29644.15,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4770",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:57.672874",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29561.31,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8776",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:47:57.687547",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30610.82,
+    "amount": 0.001,
+    "profit_percent": 3.55,
+    "response": {
+      "orderId": "TEST-8273",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:00.695641",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29815.47,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6248",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:00.705736",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30432.07,
+    "amount": 0.001,
+    "profit_percent": 2.07,
+    "response": {
+      "orderId": "TEST-2701",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:03.711643",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29312.24,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1172",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:06.717637",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30471.68,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2921",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:09.725021",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30533.48,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9979",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:12.737511",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29895.87,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2715",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:15.748574",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29248.83,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2183",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:18.760762",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30099.28,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9410",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:18.776972",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30772.63,
+    "amount": 0.001,
+    "profit_percent": 2.24,
+    "response": {
+      "orderId": "TEST-5769",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:21.791931",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29480.87,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7401",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:24.808835",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29984.65,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5314",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:24.816086",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30954.47,
+    "amount": 0.001,
+    "profit_percent": 3.23,
+    "response": {
+      "orderId": "TEST-6218",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:27.825195",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30140.16,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6135",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:30.837390",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29079.77,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5264",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:30.855776",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30546.87,
+    "amount": 0.001,
+    "profit_percent": 5.05,
+    "response": {
+      "orderId": "TEST-9901",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:33.868487",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30904.94,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9332",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:36.887481",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29223.84,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6617",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:36.894122",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30721.44,
+    "amount": 0.001,
+    "profit_percent": 5.12,
+    "response": {
+      "orderId": "TEST-1502",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:39.902680",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30808.09,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6715",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:42.910946",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30094.54,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3919",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:45.920941",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30885.98,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3512",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:48.931335",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29085.08,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9878",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:48.944496",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30898.92,
+    "amount": 0.001,
+    "profit_percent": 6.24,
+    "response": {
+      "orderId": "TEST-6383",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:51.958098",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29589.84,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6574",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:54.978679",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30031.77,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5534",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:48:57.994647",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30710.06,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8181",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:01.003337",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30763.48,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8366",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:04.013090",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30540.03,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1500",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:07.025379",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30887.81,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2942",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:10.034617",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30339.61,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8908",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:13.043443",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29137.41,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4173",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:16.056496",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30302.74,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6497",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:19.068909",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29040.74,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8957",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:22.078714",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29069.16,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5370",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:22.095176",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30029.92,
+    "amount": 0.001,
+    "profit_percent": 3.31,
+    "response": {
+      "orderId": "TEST-4673",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:25.112437",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30330.67,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2630",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:28.147823",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30389.9,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5724",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:31.165421",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29452.18,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9072",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:34.178631",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30226.82,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9921",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:37.209313",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30086.02,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5197",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:40.221515",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29286.51,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5828",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:40.230713",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30490.93,
+    "amount": 0.001,
+    "profit_percent": 4.11,
+    "response": {
+      "orderId": "TEST-6702",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:43.239671",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29198.33,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6451",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:46.251600",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29791.09,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2093",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:49.263468",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29581.24,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5089",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:49.277828",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30495.78,
+    "amount": 0.001,
+    "profit_percent": 3.09,
+    "response": {
+      "orderId": "TEST-3625",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:52.287873",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29493.2,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1321",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:55.297707",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29669.54,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7069",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:55.307350",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30990.32,
+    "amount": 0.001,
+    "profit_percent": 4.45,
+    "response": {
+      "orderId": "TEST-2841",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:58.317272",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29283.47,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6032",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:49:58.327376",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30123.97,
+    "amount": 0.001,
+    "profit_percent": 2.87,
+    "response": {
+      "orderId": "TEST-7201",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:01.336644",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30668.85,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7443",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:04.347361",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30403.44,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3454",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:07.359395",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30369.63,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2841",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:10.372481",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29092.26,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1983",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:13.385127",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30117.19,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2979",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:16.397794",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30956.46,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2777",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:19.415612",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29194.68,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8048",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:22.433611",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29523.0,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1020",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:22.443089",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30209.02,
+    "amount": 0.001,
+    "profit_percent": 2.32,
+    "response": {
+      "orderId": "TEST-2285",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:25.456596",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30637.69,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4628",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:28.477891",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30548.65,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9752",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:31.491921",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30384.85,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4685",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:34.500564",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29927.64,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5085",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:34.509135",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30858.57,
+    "amount": 0.001,
+    "profit_percent": 3.11,
+    "response": {
+      "orderId": "TEST-5462",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:37.518900",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30069.33,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4647",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:40.533315",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30913.78,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2734",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:43.548086",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29411.9,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9031",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:43.555808",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30400.81,
+    "amount": 0.001,
+    "profit_percent": 3.36,
+    "response": {
+      "orderId": "TEST-2651",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:46.567069",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29542.41,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8177",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:49.579775",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29866.38,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9665",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:52.593665",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29351.02,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7147",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:52.604221",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30836.84,
+    "amount": 0.001,
+    "profit_percent": 5.06,
+    "response": {
+      "orderId": "TEST-6391",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:55.614312",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29958.62,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4332",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:50:58.635214",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30509.8,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1954",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:01.650491",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30015.18,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9161",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:04.666199",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30915.19,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1860",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:07.680847",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29882.9,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5158",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:10.694432",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29449.24,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3996",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:10.705034",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30734.06,
+    "amount": 0.001,
+    "profit_percent": 4.36,
+    "response": {
+      "orderId": "TEST-4774",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:13.715653",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30208.83,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5623",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:16.731150",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29119.11,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7445",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:19.743170",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29357.47,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8711",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:19.751319",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30247.35,
+    "amount": 0.001,
+    "profit_percent": 3.03,
+    "response": {
+      "orderId": "TEST-6751",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:22.762997",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30313.89,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7005",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:25.777365",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30306.19,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2905",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:28.789733",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30829.54,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5408",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:31.806049",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29612.9,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5290",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:34.822290",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30347.97,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5854",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:37.838199",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29993.56,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2547",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:40.852283",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29186.67,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6343",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:43.867132",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29328.04,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5224",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:43.879183",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30708.96,
+    "amount": 0.001,
+    "profit_percent": 4.71,
+    "response": {
+      "orderId": "TEST-2723",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:46.890325",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29273.05,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6152",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:46.902392",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30968.34,
+    "amount": 0.001,
+    "profit_percent": 5.79,
+    "response": {
+      "orderId": "TEST-8524",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:49.916673",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29135.84,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9019",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:52.940218",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30459.44,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6632",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:55.962744",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30426.93,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7602",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:51:58.974261",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30909.06,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2808",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:01.987149",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30637.1,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1057",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:05.008770",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30568.12,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5155",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:08.031593",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30546.24,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2111",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:11.054496",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29891.18,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2353",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:14.074566",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29654.2,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1284",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:14.085921",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30913.11,
+    "amount": 0.001,
+    "profit_percent": 4.25,
+    "response": {
+      "orderId": "TEST-1240",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:17.097999",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29879.3,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6974",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:20.122475",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30003.86,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9105",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:23.134578",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30922.21,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9154",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:26.156828",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29874.13,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6974",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:29.170220",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30566.68,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1480",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:32.186051",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30947.35,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5176",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:35.201749",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29942.0,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3468",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:35.213828",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30994.74,
+    "amount": 0.001,
+    "profit_percent": 3.52,
+    "response": {
+      "orderId": "TEST-9653",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:38.225794",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29324.41,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5144",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:41.239428",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29720.44,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3052",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:41.248821",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30954.24,
+    "amount": 0.001,
+    "profit_percent": 4.15,
+    "response": {
+      "orderId": "TEST-3510",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:44.261629",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30795.76,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2101",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:47.278486",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30367.6,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9360",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:50.307491",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30400.6,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9592",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:53.321126",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29920.05,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4205",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:56.342081",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29926.59,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9471",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:52:59.359468",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30202.68,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3405",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:02.378933",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30381.53,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8590",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:05.397684",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30184.67,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5665",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:05.411165",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30889.28,
+    "amount": 0.001,
+    "profit_percent": 2.33,
+    "response": {
+      "orderId": "TEST-5230",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:08.423373",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29392.09,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3066",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:08.435354",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30171.44,
+    "amount": 0.001,
+    "profit_percent": 2.65,
+    "response": {
+      "orderId": "TEST-1312",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:11.448720",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29618.06,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3934",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:11.466982",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30247.17,
+    "amount": 0.001,
+    "profit_percent": 2.12,
+    "response": {
+      "orderId": "TEST-2252",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:14.480156",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30906.69,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2852",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:17.497163",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30078.62,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6369",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:20.514344",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29258.13,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4581",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:20.527538",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30094.06,
+    "amount": 0.001,
+    "profit_percent": 2.86,
+    "response": {
+      "orderId": "TEST-6621",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:23.540882",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30222.24,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8889",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:26.556157",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29154.81,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4144",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:26.568689",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30620.36,
+    "amount": 0.001,
+    "profit_percent": 5.03,
+    "response": {
+      "orderId": "TEST-7758",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:29.583252",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30039.19,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7459",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:32.601302",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29249.28,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2601",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:35.617493",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29472.37,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5150",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:38.634336",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30966.9,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4442",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:41.664516",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30573.21,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4274",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:44.682344",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30457.44,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9969",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:47.699029",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29871.63,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6306",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:47.719735",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30492.85,
+    "amount": 0.001,
+    "profit_percent": 2.08,
+    "response": {
+      "orderId": "TEST-9004",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:50.732959",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30862.44,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6551",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:53.751306",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30270.71,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1824",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:56.772911",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30996.09,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7611",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:53:59.802571",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29514.7,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3166",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:02.823794",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30628.18,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1106",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:05.847403",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30904.0,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1413",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:08.864363",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30633.42,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6978",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:11.880682",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29372.54,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5352",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:11.894137",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30915.97,
+    "amount": 0.001,
+    "profit_percent": 5.25,
+    "response": {
+      "orderId": "TEST-8885",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:14.907444",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29497.75,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5398",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:14.920450",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30840.93,
+    "amount": 0.001,
+    "profit_percent": 4.55,
+    "response": {
+      "orderId": "TEST-2768",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:17.933163",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29979.36,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8972",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:20.959797",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30072.06,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2548",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:23.973849",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29829.47,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3953",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:23.987036",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30734.62,
+    "amount": 0.001,
+    "profit_percent": 3.03,
+    "response": {
+      "orderId": "TEST-1452",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:26.998624",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30049.38,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1801",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:27.010819",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30921.96,
+    "amount": 0.001,
+    "profit_percent": 2.9,
+    "response": {
+      "orderId": "TEST-6033",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:30.024747",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30123.75,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1352",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:33.050876",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29059.65,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7566",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:33.070485",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 29860.39,
+    "amount": 0.001,
+    "profit_percent": 2.76,
+    "response": {
+      "orderId": "TEST-9357",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:36.084353",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30842.18,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7079",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:39.113335",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30979.72,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2339",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:42.128657",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29257.23,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5570",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:42.140927",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30103.18,
+    "amount": 0.001,
+    "profit_percent": 2.89,
+    "response": {
+      "orderId": "TEST-4790",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:45.154419",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30375.8,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9875",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:48.174147",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29653.62,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3083",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:51.190596",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30846.79,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7351",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:54.213607",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29712.75,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6604",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:54:57.265080",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29438.9,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8924",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:00.302243",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29510.15,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6131",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:00.315494",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30604.78,
+    "amount": 0.001,
+    "profit_percent": 3.71,
+    "response": {
+      "orderId": "TEST-4755",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:03.329975",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30889.35,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7167",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:06.348834",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30099.96,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3433",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:06.378178",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30759.62,
+    "amount": 0.001,
+    "profit_percent": 2.19,
+    "response": {
+      "orderId": "TEST-6737",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:09.393128",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30359.4,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5318",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:12.406350",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29252.02,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4529",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:15.426754",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29490.05,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3201",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:18.445019",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30833.42,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9286",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:21.464747",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30519.13,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5597",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:24.484043",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29216.0,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5138",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:24.498574",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30757.26,
+    "amount": 0.001,
+    "profit_percent": 5.28,
+    "response": {
+      "orderId": "TEST-3554",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:27.513791",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29530.05,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3454",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:30.535903",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29498.86,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1147",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:33.569172",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30170.06,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4684",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:33.583710",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30813.91,
+    "amount": 0.001,
+    "profit_percent": 2.13,
+    "response": {
+      "orderId": "TEST-6412",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:36.597436",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30933.53,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1128",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:39.627118",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30848.03,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9209",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:42.646004",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30408.06,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9787",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:45.664770",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29585.65,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4390",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:48.679917",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29923.92,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8813",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:51.696028",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29015.18,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2363",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:51.708233",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30224.51,
+    "amount": 0.001,
+    "profit_percent": 4.17,
+    "response": {
+      "orderId": "TEST-3273",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:54.723748",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30595.09,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8159",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:55:57.743594",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30106.26,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1904",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:00.771122",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30422.89,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8904",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:03.789133",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29609.31,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6048",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:06.815311",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30907.3,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6582",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:09.834382",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30059.52,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3921",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:12.853379",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30478.53,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2528",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:15.869243",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29000.76,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9807",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:18.887716",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29908.49,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5082",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:21.905632",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29929.42,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3518",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:21.924202",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30705.55,
+    "amount": 0.001,
+    "profit_percent": 2.59,
+    "response": {
+      "orderId": "TEST-1042",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:24.944224",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30437.31,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5621",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:27.960129",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29651.82,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7635",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:27.975554",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30860.12,
+    "amount": 0.001,
+    "profit_percent": 4.07,
+    "response": {
+      "orderId": "TEST-7466",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:30.991783",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30009.38,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6863",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:34.009909",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30837.8,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7088",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:37.027309",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30616.4,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9136",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:40.046889",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29121.02,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9313",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:40.059819",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30871.05,
+    "amount": 0.001,
+    "profit_percent": 6.01,
+    "response": {
+      "orderId": "TEST-3257",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:43.073146",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29251.14,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4522",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:43.088303",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30557.08,
+    "amount": 0.001,
+    "profit_percent": 4.46,
+    "response": {
+      "orderId": "TEST-4725",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:46.104011",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30771.29,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9405",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:49.117198",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29283.45,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6771",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:52.135701",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29970.82,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1400",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:52.162572",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30857.69,
+    "amount": 0.001,
+    "profit_percent": 2.96,
+    "response": {
+      "orderId": "TEST-3972",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:55.179761",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30163.11,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1595",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:56:55.195544",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30847.49,
+    "amount": 0.001,
+    "profit_percent": 2.27,
+    "response": {
+      "orderId": "TEST-6789",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:58:31.929770",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30285.46,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1467",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:58:34.948407",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29078.58,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5862",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:58:34.981966",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30747.77,
+    "amount": 0.001,
+    "profit_percent": 5.74,
+    "response": {
+      "orderId": "TEST-9789",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:58:38.001146",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29443.81,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9153",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:58:38.017567",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30827.69,
+    "amount": 0.001,
+    "profit_percent": 4.7,
+    "response": {
+      "orderId": "TEST-4730",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:58:41.033579",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30910.84,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8678",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:58:44.053641",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29068.64,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9546",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:58:44.072580",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30634.1,
+    "amount": 0.001,
+    "profit_percent": 5.39,
+    "response": {
+      "orderId": "TEST-2711",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:58:47.090225",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30457.01,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6222",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:58:50.127474",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29767.68,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2551",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:58:53.155522",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30923.38,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5062",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:58:56.172463",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30019.21,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8506",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:58:59.190637",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30031.08,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5521",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:58:59.224070",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30999.15,
+    "amount": 0.001,
+    "profit_percent": 3.22,
+    "response": {
+      "orderId": "TEST-3678",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:02.244507",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29521.71,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8574",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:05.273267",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30564.15,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8706",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:08.302213",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30041.5,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1522",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:11.324290",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29969.36,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1324",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:14.356610",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30108.26,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4023",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:14.370673",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30730.26,
+    "amount": 0.001,
+    "profit_percent": 2.07,
+    "response": {
+      "orderId": "TEST-5555",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:17.388069",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30329.56,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6357",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:20.416282",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29414.54,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4502",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:23.448517",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29260.62,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4572",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:23.466154",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30947.07,
+    "amount": 0.001,
+    "profit_percent": 5.76,
+    "response": {
+      "orderId": "TEST-3823",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:26.483954",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29846.71,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7924",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:29.504427",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29310.03,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6766",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:32.523663",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30083.92,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4568",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:32.538871",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30726.83,
+    "amount": 0.001,
+    "profit_percent": 2.14,
+    "response": {
+      "orderId": "TEST-4061",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:35.552925",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30393.57,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2129",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:38.569199",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29015.28,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8252",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:38.587595",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30174.19,
+    "amount": 0.001,
+    "profit_percent": 3.99,
+    "response": {
+      "orderId": "TEST-8280",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:41.607134",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30567.1,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5739",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:44.628432",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30089.82,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5168",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:47.648824",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29112.58,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9924",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:47.662944",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30012.01,
+    "amount": 0.001,
+    "profit_percent": 3.09,
+    "response": {
+      "orderId": "TEST-8370",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:50.681603",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30244.61,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7730",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:53.701124",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30984.86,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4971",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:56.737396",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30409.29,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1234",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T11:59:59.757313",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29978.53,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9528",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:02.779414",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29512.73,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8558",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:05.795681",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29113.28,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6599",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:05.817457",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30772.99,
+    "amount": 0.001,
+    "profit_percent": 5.7,
+    "response": {
+      "orderId": "TEST-1347",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:08.838115",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30425.81,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-5822",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:11.855956",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30885.54,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3473",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:14.874812",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29285.49,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-9982",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:17.895565",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30406.03,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1384",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:20.930345",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29780.11,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-1743",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:20.949440",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30684.23,
+    "amount": 0.001,
+    "profit_percent": 3.04,
+    "response": {
+      "orderId": "TEST-6537",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:23.966967",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30002.84,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-6748",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:26.988173",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30831.0,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-8827",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:30.005984",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30313.93,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4599",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:33.026814",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29037.37,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7678",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:33.054893",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30861.4,
+    "amount": 0.001,
+    "profit_percent": 6.28,
+    "response": {
+      "orderId": "TEST-8180",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:36.074546",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30111.03,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4367",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:39.097122",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29571.08,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3881",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:39.112509",
+    "type": "sell",
+    "market": "BTC-EUR",
+    "price": 30819.88,
+    "amount": 0.001,
+    "profit_percent": 4.22,
+    "response": {
+      "orderId": "TEST-6811",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:42.129635",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30220.08,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-4662",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:45.148625",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29843.05,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2751",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:48.166754",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 29658.02,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-3296",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:51.188466",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30745.28,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-2481",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:54.204943",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30284.65,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7655",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-04T12:00:57.223602",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 30916.82,
+    "amount": 0.001,
+    "response": {
+      "orderId": "TEST-7289",
+      "status": "filled"
+    }
+  },
+  {
+    "time": "2025-08-05T13:27:34.363393",
+    "type": "buy",
+    "market": "BTC-EUR",
+    "price": 99547.0
+  }
+]
